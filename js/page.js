@@ -107,9 +107,6 @@ document.addEventListener("DOMContentLoaded", function() {
     desc: "Développement de 3 projets C# .NET 9 en collaboration avec un autre stagiaire. Ces applications automatisent la préparation à l'arrivée et au départ des agents : déplacement de données d'une API à un DataLake puis de ce dernier vers un DataWareHouse, le dernier projet prépare les différentes actions qui seront effectuées lors de l'arrivée/départ de l'employé/prestataire.",
     tags: ["C#", ".NET 9", "HTTP Client", "xUnit", "FluentAssertions", "FakeItEasy"],
     images: [
-      { src: "img/projets/stage2-1.png", caption: "Vue globale premier projet" },
-      { src: "img/projets/stage2-2.png", caption: "Vue globale deuxième projet" },
-      { src: "img/projets/stage2-3.png", caption: "Vue globale troisième projet" },
       { src: "img/projets/stage2-4.png", caption: "Exemple Test Unitaire" }
     ]
   }
